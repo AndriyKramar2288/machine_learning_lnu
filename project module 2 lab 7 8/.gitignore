@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+models/*.joblib
+models/active.txt
+data/books.csv
